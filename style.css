@@ -1,0 +1,350 @@
+/* ============================
+   CSS VARIABLES (tema warna)
+   ============================ */
+:root {
+  --hijau-tua:   #3a5a2e;
+  --hijau-muda:  #6a9b54;
+  --hijau-terang:#c5d5b0;
+  --krem:        #f5f0e8;
+  --krem-tua:    #e8dfc8;
+  --teks-gelap:  #2c2c2c;
+  --teks-abu:    #5a5a5a;
+  --putih:       #ffffff;
+  --bayangan:    rgba(58, 90, 46, 0.12);
+}
+
+/* ============================
+   RESET & BASE
+   ============================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', Arial, sans-serif;
+  background-color: var(--krem);
+  color: var(--teks-gelap);
+  line-height: 1.7;
+}
+
+h1, h2, h3, .header-title, .biodata-name, .project-title {
+  font-family: 'Lora', Georgia, serif;
+}
+
+/* ============================
+   HEADER
+   ============================ */
+.header {
+  background-color: var(--hijau-tua);
+  color: var(--putih);
+  text-align: center;
+  padding: 50px 20px 40px;
+}
+
+.header-subject {
+  font-size: 0.85rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--hijau-terang);
+  margin-bottom: 10px;
+}
+
+.header-title {
+  font-size: 2.6rem;
+  font-weight: normal;
+  margin-bottom: 10px;
+}
+
+.header-sub {
+  font-size: 0.95rem;
+  color: var(--krem-tua);
+}
+
+/* ============================
+   CONTAINER
+   ============================ */
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 20px 60px;
+}
+
+/* ============================
+   SECTION
+   ============================ */
+.section {
+  margin-bottom: 60px;
+}
+
+.section-label {
+  font-size: 0.78rem;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: var(--hijau-muda);
+  border-bottom: 2px solid var(--hijau-terang);
+  padding-bottom: 8px;
+  margin-bottom: 24px;
+}
+
+/* ============================
+   BIODATA CARD
+   ============================ */
+.biodata-card {
+  background: var(--putih);
+  border-radius: 12px;
+  box-shadow: 0 4px 16px var(--bayangan);
+  display: flex;
+  gap: 30px;
+  padding: 30px;
+  align-items: flex-start;
+}
+
+.biodata-photo-wrap {
+  flex-shrink: 0;
+}
+
+.biodata-photo {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid var(--hijau-terang);
+  background-color: var(--hijau-terang);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+}
+
+.biodata-name {
+  font-size: 1.5rem;
+  font-weight: normal;
+  color: var(--hijau-tua);
+  margin-bottom: 4px;
+}
+
+.biodata-school {
+  font-size: 0.9rem;
+  color: var(--teks-abu);
+  margin-bottom: 16px;
+}
+
+.biodata-table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.biodata-table td {
+  padding: 6px 10px;
+  font-size: 0.92rem;
+  border: none;
+}
+
+.biodata-key {
+  color: var(--hijau-tua);
+  font-weight: bold;
+  width: 90px;
+}
+
+/* ============================
+   ABOUT CARD
+   ============================ */
+.about-card {
+  background: var(--putih);
+  border-radius: 12px;
+  box-shadow: 0 4px 16px var(--bayangan);
+  padding: 28px 32px;
+  font-size: 0.97rem;
+  color: var(--teks-gelap);
+  border-left: 5px solid var(--hijau-muda);
+}
+
+.about-card strong {
+  color: var(--hijau-tua);
+}
+
+/* ============================
+   NILAI TABLE
+   ============================ */
+.table-wrap {
+  background: var(--putih);
+  border-radius: 12px;
+  box-shadow: 0 4px 16px var(--bayangan);
+  overflow: hidden;
+}
+
+.nilai-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.nilai-table thead tr {
+  background-color: var(--hijau-tua);
+  color: var(--putih);
+}
+
+.nilai-table th {
+  padding: 14px 18px;
+  text-align: left;
+  font-size: 0.88rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-weight: normal;
+}
+
+.nilai-table td {
+  padding: 12px 18px;
+  font-size: 0.93rem;
+  border-bottom: 1px solid var(--krem-tua);
+}
+
+/* Warna bergantian antar baris agar tidak polos satu warna */
+.nilai-table tbody tr:nth-child(even) {
+  background-color: var(--krem);
+}
+
+.nilai-table tbody tr:nth-child(odd) {
+  background-color: var(--putih);
+}
+
+.nilai-table tbody tr:hover {
+  background-color: var(--hijau-terang);
+}
+
+.nilai-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* Kolom No dan Nilai rata tengah */
+.nilai-table th:first-child,
+.nilai-table td:first-child,
+.nilai-table th:last-child,
+.nilai-table td:last-child {
+  text-align: center;
+}
+
+/* ============================
+   PROJECT GRID
+   ============================ */
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.project-card {
+  background: var(--putih);
+  border-radius: 12px;
+  box-shadow: 0 4px 16px var(--bayangan);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px var(--bayangan);
+}
+
+.project-num {
+  font-size: 0.75rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--hijau-muda);
+}
+
+.project-title {
+  font-size: 1.05rem;
+  font-weight: bold;
+  color: var(--hijau-tua);
+}
+
+.project-desc {
+  font-size: 0.88rem;
+  color: var(--teks-abu);
+  flex-grow: 1;
+}
+
+.project-btn {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 9px 18px;
+  background-color: var(--hijau-tua);
+  color: var(--putih);
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  text-align: center;
+  transition: background-color 0.2s;
+}
+
+.project-btn:hover {
+  background-color: var(--hijau-muda);
+}
+
+/* ============================
+   TOMBOL KEMBALI (halaman project)
+   ============================ */
+.back-btn-wrap {
+  text-align: center;
+  margin: 40px 0 20px;
+}
+
+.back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 28px;
+  background-color: var(--putih);
+  color: var(--hijau-tua);
+  border: 2px solid var(--hijau-tua);
+  border-radius: 8px;
+  text-decoration: none;
+  font-family: 'Inter', Arial, sans-serif;
+  font-size: 0.92rem;
+  font-weight: 500;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.back-btn:hover {
+  background-color: var(--hijau-tua);
+  color: var(--putih);
+}
+
+/* ============================
+   FOOTER
+   ============================ */
+.footer {
+  background-color: var(--hijau-tua);
+  color: var(--hijau-terang);
+  text-align: center;
+  padding: 20px;
+  font-size: 0.82rem;
+}
+
+/* ============================
+   RESPONSIVE (HP)
+   ============================ */
+@media (max-width: 650px) {
+  .header-title {
+    font-size: 1.8rem;
+  }
+
+  .biodata-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .biodata-key {
+    width: 80px;
+  }
+
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+}

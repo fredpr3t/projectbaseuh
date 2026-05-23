@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project 1 – Halaman Biodata Interaktif</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .detail-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-top: 16px;
+    }
+    .detail-box {
+      background: var(--krem);
+      border-radius: 10px;
+      padding: 18px 20px;
+      border-left: 4px solid var(--hijau-muda);
+    }
+    .detail-box h4 {
+      font-family: 'Lora', serif;
+      color: var(--hijau-tua);
+      margin-bottom: 8px;
+      font-size: 1rem;
+    }
+    .detail-box p {
+      font-size: 0.88rem;
+      color: var(--teks-abu);
+      margin: 0;
+    }
+    .tech-tags {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 12px;
+    }
+    .tech-tag {
+      background: var(--hijau-tua);
+      color: var(--putih);
+      padding: 5px 14px;
+      border-radius: 20px;
+      font-size: 0.82rem;
+    }
+    @media (max-width: 650px) {
+      .detail-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <div class="header-inner">
+      <p class="header-subject">Project 01</p>
+      <h1 class="header-title">Halaman Biodata Interaktif</h1>
+      <p class="header-sub">Frederick Pardomuan Hutabarat · XIA1</p>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="section">
+      <div class="section-label">Deskripsi Project</div>
+      <div class="about-card">
+        <p>
+          Project pertama ini adalah halaman biodata pribadi berbasis web yang menampilkan
+          informasi diri secara lengkap dan terstruktur. Halaman ini dirancang agar terlihat
+          rapi dan mudah dibaca, sekaligus menjadi latihan pertama saya dalam membangun
+          tampilan website dari nol menggunakan HTML dan CSS.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-label">Fitur yang Ada</div>
+      <div class="detail-grid">
+        <div class="detail-box">
+          <h4>Kartu Profil</h4>
+          <p>Menampilkan foto, nama, dan identitas diri dalam satu tampilan yang terorganisir.</p>
+        </div>
+        <div class="detail-box">
+          <h4>Tabel Informasi</h4>
+          <p>Data diri seperti kelas, sekolah, hobi, dan cita-cita disajikan dalam tabel yang rapi.</p>
+        </div>
+        <div class="detail-box">
+          <h4>Warna Konsisten</h4>
+          <p>Menggunakan palet warna yang seragam dari header hingga footer agar enak dilihat.</p>
+        </div>
+        <div class="detail-box">
+          <h4>Tampilan Responsif</h4>
+          <p>Layout menyesuaikan ukuran layar, baik di laptop maupun di HP.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-label">Teknologi yang Digunakan</div>
+      <div class="about-card">
+        <div class="tech-tags">
+          <span class="tech-tag">HTML</span>
+          <span class="tech-tag">CSS</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-label">Yang Saya Pelajari</div>
+      <div class="about-card">
+        <p>
+          Dari project ini, saya belajar cara menyusun struktur halaman HTML yang benar,
+          mulai dari tag dasar seperti <code>&lt;header&gt;</code>, <code>&lt;table&gt;</code>,
+          hingga <code>&lt;footer&gt;</code>. Di sisi CSS, saya memahami bagaimana properti
+          seperti <em>margin</em>, <em>padding</em>, dan <em>color</em> bekerja untuk membuat
+          tampilan yang terlihat rapi. Project ini juga mengajarkan saya pentingnya konsistensi
+          desain — bahwa memilih palet warna yang seragam dari awal akan membuat hasil akhir
+          jauh lebih enak dipandang.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="back-btn-wrap">
+      <a href="index.html" class="back-btn">← Kembali ke Halaman Utama</a>
+    </div>
+  </footer>
+
+  <script>
+    console.log("Halaman Project 1 dibuka.");
+  </script>
+</body>
+</html>

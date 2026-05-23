@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project 3 – Website Report Siswa</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .detail-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-top: 16px;
+    }
+    .detail-box {
+      background: var(--krem);
+      border-radius: 10px;
+      padding: 18px 20px;
+      border-left: 4px solid var(--hijau-muda);
+    }
+    .detail-box h4 {
+      font-family: 'Lora', serif;
+      color: var(--hijau-tua);
+      margin-bottom: 8px;
+      font-size: 1rem;
+    }
+    .detail-box p {
+      font-size: 0.88rem;
+      color: var(--teks-abu);
+      margin: 0;
+    }
+    .tech-tags {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 12px;
+    }
+    .tech-tag {
+      background: var(--hijau-tua);
+      color: var(--putih);
+      padding: 5px 14px;
+      border-radius: 20px;
+      font-size: 0.82rem;
+    }
+    @media (max-width: 650px) {
+      .detail-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <div class="header-inner">
+      <p class="header-subject">Project 03</p>
+      <h1 class="header-title">Website Report Siswa</h1>
+      <p class="header-sub">Frederick Pardomuan Hutabarat · XIA1</p>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="section">
+      <div class="section-label">Deskripsi Project</div>
+      <div class="about-card">
+        <p>
+          Project ketiga sekaligus project akhir semester ini adalah website report siswa
+          yang sedang Anda lihat sekarang. Website ini dibuat sebagai tugas ulangan praktik
+          TIK dan merupakan gabungan dari semua yang telah saya pelajari selama satu semester,
+          mulai dari struktur HTML, styling CSS, hingga interaksi dasar dengan JavaScript.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-label">Fitur yang Ada</div>
+      <div class="detail-grid">
+        <div class="detail-box">
+          <h4>Multi-Halaman</h4>
+          <p>Terdiri dari halaman utama dan tiga halaman project yang terhubung satu sama lain.</p>
+        </div>
+        <div class="detail-box">
+          <h4>Tabel Nilai</h4>
+          <p>Menampilkan rekap nilai ulangan semester dalam tabel dengan warna baris bergantian.</p>
+        </div>
+        <div class="detail-box">
+          <h4>Card Project</h4>
+          <p>Tiga card project dengan efek hover yang menampilkan daftar karya selama semester.</p>
+        </div>
+        <div class="detail-box">
+          <h4>Desain Responsif</h4>
+          <p>Tampilan menyesuaikan layar HP maupun laptop dengan layout yang tetap rapi.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-label">Teknologi yang Digunakan</div>
+      <div class="about-card">
+        <div class="tech-tags">
+          <span class="tech-tag">HTML</span>
+          <span class="tech-tag">CSS</span>
+          <span class="tech-tag">JavaScript</span>
+          <span class="tech-tag">Google Fonts</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-label">Yang Saya Pelajari</div>
+      <div class="about-card">
+        <p>
+          Project ini adalah yang paling kompleks yang pernah saya buat dan mengajarkan banyak
+          hal sekaligus. Saya belajar cara mengelola beberapa file HTML yang saling terhubung,
+          serta bagaimana satu file CSS bisa digunakan bersama oleh banyak halaman sekaligus.
+          Selain itu, saya semakin sadar bahwa desain yang baik bukan soal banyaknya elemen,
+          melainkan soal konsistensi dan keterbacaan. Project ini juga menjadi bukti bagi saya
+          bahwa dari nol, saya bisa membangun sesuatu yang fungsional dan terlihat layak —
+          sebuah pengalaman yang cukup memuaskan.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="back-btn-wrap">
+      <a href="index.html" class="back-btn">← Kembali ke Halaman Utama</a>
+    </div>
+  </footer>
+
+  <script>
+    console.log("Halaman Project 3 dibuka.");
+  </script>
+</body>
+</html>

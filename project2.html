@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project 2 – Kalkulator Sederhana</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .detail-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-top: 16px;
+    }
+    .detail-box {
+      background: var(--krem);
+      border-radius: 10px;
+      padding: 18px 20px;
+      border-left: 4px solid var(--hijau-muda);
+    }
+    .detail-box h4 {
+      font-family: 'Lora', serif;
+      color: var(--hijau-tua);
+      margin-bottom: 8px;
+      font-size: 1rem;
+    }
+    .detail-box p {
+      font-size: 0.88rem;
+      color: var(--teks-abu);
+      margin: 0;
+    }
+    .tech-tags {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 12px;
+    }
+    .tech-tag {
+      background: var(--hijau-tua);
+      color: var(--putih);
+      padding: 5px 14px;
+      border-radius: 20px;
+      font-size: 0.82rem;
+    }
+    @media (max-width: 650px) {
+      .detail-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <div class="header-inner">
+      <p class="header-subject">Project 02</p>
+      <h1 class="header-title">Kalkulator Sederhana</h1>
+      <p class="header-sub">Frederick Pardomuan Hutabarat · XIA1</p>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="section">
+      <div class="section-label">Deskripsi Project</div>
+      <div class="about-card">
+        <p>
+          Project kedua ini adalah kalkulator berbasis web yang dapat melakukan operasi
+          matematika dasar. Ini merupakan project pertama saya yang menggunakan JavaScript,
+          sehingga menjadi langkah awal saya dalam memahami bagaimana sebuah halaman web
+          bisa menjadi interaktif dan merespons aksi dari pengguna.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-label">Fitur yang Ada</div>
+      <div class="detail-grid">
+        <div class="detail-box">
+          <h4>Operasi Dasar</h4>
+          <p>Mendukung penjumlahan, pengurangan, perkalian, dan pembagian antar dua angka.</p>
+        </div>
+        <div class="detail-box">
+          <h4>Tombol Reset</h4>
+          <p>Tombol "Clear" untuk mengosongkan input dan hasil dengan satu klik.</p>
+        </div>
+        <div class="detail-box">
+          <h4>Validasi Input</h4>
+          <p>Menampilkan pesan peringatan apabila kolom input dibiarkan kosong saat menghitung.</p>
+        </div>
+        <div class="detail-box">
+          <h4>Tampilan Hasil</h4>
+          <p>Hasil perhitungan ditampilkan langsung di halaman tanpa perlu reload.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-label">Teknologi yang Digunakan</div>
+      <div class="about-card">
+        <div class="tech-tags">
+          <span class="tech-tag">HTML</span>
+          <span class="tech-tag">CSS</span>
+          <span class="tech-tag">JavaScript</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-label">Yang Saya Pelajari</div>
+      <div class="about-card">
+        <p>
+          Project ini adalah pertama kalinya saya benar-benar merasakan manfaat JavaScript.
+          Saya belajar cara mengambil nilai dari input menggunakan <code>document.getElementById</code>,
+          melakukan perhitungan dengan variabel, lalu menampilkan hasilnya kembali ke halaman.
+          Saya juga belajar tentang pentingnya validasi — bahwa sebuah program harus bisa
+          menangani input yang salah atau kosong agar tidak crash. Pengalaman ini membuat
+          saya lebih paham bagaimana logika pemrograman bekerja secara nyata.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="back-btn-wrap">
+      <a href="index.html" class="back-btn">← Kembali ke Halaman Utama</a>
+    </div>
+  </footer>
+
+  <script>
+    console.log("Halaman Project 2 dibuka.");
+  </script>
+</body>
+</html>
